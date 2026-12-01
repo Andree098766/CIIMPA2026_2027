@@ -1,7 +1,8 @@
 \stepcounter{weeknum}
+
 \section{Semana \theweeknum}
 
-\subsection{Spivak, capítulo 8}
+\subsection{Spivak, capítulo 8 + Apéndice continuidad uniforme}
 
 \cprob {
     Se dice que un conjunto $A$ de números reales es \textbf{denso} si
@@ -39,4 +40,101 @@
         \item Demostrar que si $f$ satisface las conclusiones del teorema
             de los valores intermedios, entonces $f$ es continua.
     \end{enumerate}
+}
+
+
+\cprob {
+	Suponga que $f$ es continua en $[a,b]$ y $f(a)f(b)<0$. Entonces o bien $f\left(\frac{a+b}{2}\right) = 0 $ o $f$ tiene signos distintos en alguno de los intervalos $[a, (a+b)/2]$ o $[(a+b)/2, b]$ pero no en ambos a la vez. Explique por qué siempre ocurre esto. Si $f((a+b)/2)\neq 0$ sea $I_{1}$ el intervalo que tiene extremos de signos opuestos bajo $f$ y $m_{1}$ su punto medio, muestre que el punto medio de $I_{1}$ bajo $f$ es $0$ o divide a $I_{1}$ en dos intervalos uno de los cuales tiene extremos con signos opuestos bajo $f$, sea $I_{2}$ el intervalo que cambia de signo. El proceso se repite de forma similar para todo entero positivo $n$ siempre y cuando, ninguno de los $n-1$ puntos medios anteriores sea un cero de $f$. Muestre que de esta manera, el proceso siempre converge a un punto $x$ tal que $f(x)=0$.
+}
+
+\cprob {
+	Un número $x$ recibe el nombre de \textbf{casi cota superior} de un conjunto $A$ si en $A$ existen sólo un número finito de números $y$ con $y\geq x$, de manera análoga pueden definirse las \textbf{casi cotas inferiores}. 
+	\begin{enumerate}
+		\item Suponga que $A$ es un conjunto infinito acotado. Demostrar que el conjunto $B$ de todas las casi cotas superiores de $A$ es no vacío y acotado inferiormente.
+		
+		\item Del inciso anterior, se sigue que existe $\inf B$; este número recibe el nombre de \textbf{límite superior} de $A$ y se denota por $\overline{\lim} \, A$ o $\limsup A$. Similarmente, con el conjunto de cotas casi inferiores se define el \textbf{límite inferior} de $A$ y se denota por $\underline{\lim} \, A$ o $\liminf A$. Muestre que
+		\begin{equation*}
+			\liminf A \leq \limsup A.
+		\end{equation*}
+	\end{enumerate}
+}
+
+\cprob {
+	Sea $f$ una función continua en $\R$. Un punto sobre $x$ recibe el nombre de \textbf{punto de sombra} de $f$ si existe un número $y>x$ con $f(y)>f(x)$. Supongamos que todos los puntos de $(a,b)$ son puntos de sombra, pero que a y b no lo son.
+	\begin{enumerate}
+		\item Demostrar que si $x$ está en $(a,b)$, entonces $f(x) \leq f(b)$.
+		
+		\item Demostrar que $f(a) \leq f(b)$.
+		
+		\item Finalmente, utilizando el hecho de que $a$ no es un punto de sombra, demostrar que $f(a)=f(b)$.
+	\end{enumerate}
+}
+
+\cprob {
+	\begin{enumerate}
+		\item ¿Para cuál de los valores siguientes de $\alpha$ es la función $f(x)=x^{\alpha}$ uniformemente continua en $[0, \infty)$: $\alpha = 1/3, 1/2, 2, 3$?
+		
+		\item Hallar una función $f$ que sea continua y acotada en $(0, 1]$, pero no uniferomemente continua en $(0,1]$.
+		
+		\item Hallar una función $f$ que sea continua y acotada en $[0, \infty)$, pero no uniferomemente continua en $[0, \infty)$.
+	\end{enumerate}
+}
+
+\cprob {
+	\begin{enumerate}
+		\item Demostrar que si $f$ y $g$ son uniformemente continuas en $A$, entonces $f+g$ también lo es.
+		
+		\item Demostrar que si $f$ y $g$ son uniformemente continuas y acotadas en $A$, entonces $fg$ es uniformente continua en $A$.
+		
+		\item En el inciso previo, muestre que si una función no es acotada, entonces $fg$ no necesariamente es uniformente continua en $A$.
+		
+		\item Suponga que $f$ es uniformemente continua en $A$, que $g$ es uniformemente continua en $B$ y que $\text{ran} f \subset B$. Demostrar que $g \circ f$ es uniformemente continua en $A$.
+	\end{enumerate}
+}
+
+\section{Bartle, secciones 2.5 y 3.1}
+
+\cprob {
+	Si $S\subset \R$ es un conjunto no vacío y $I_{S} := [\inf S, \sup S]$, muetres que $S \subset I_{S}$. Aún más, si $J$ es cualquier intervalo cerrado acotado que contiene a $S$, muestre que $I_{S} \subset J$.
+}
+
+\cprob {
+	Sea $I_{n} := [0, 1/n]$ para $n\in \N$. Pruebe que $\bigcap_{n=1}^{\infty} I_{n} = \{0\}$.
+}
+
+\cprob {
+	Sea $J_{n} := (0, 1/n)$ para $n\in \N$. Pruebe que $\bigcap_{n=1}^{\infty} J_{n} = \emptyset$.
+}
+
+\cprob {
+	Sea $K_{n} := (n, \infty)$ para $n\in \N$. Pruebe que $\bigcap_{n=1}^{\infty} K_{n} = \emptyset$.
+}
+
+\cprob {
+	Muestre que si $a_{k}, b_{k} \in \{0, 1, 2,..., 9\}$ y si 
+	\begin{equation*}
+		\frac{a_{1}}{10} + \frac{a_{2}}{10^{2}} + \cdots + \frac{a_{n}}{10^{n}} = \frac{b_{1}}{10} + \frac{b_{2}}{10^{2}} + \cdots + \frac{b_{m}}{10^{m}} \neq 0
+	\end{equation*}
+	entonces $n=m$ y $a_{k}=b_{k}$ para $k=1, 2, ..., n$.
+}
+
+\cprob {
+	Pruebe que $\lim(x_{n})=0$ si y sólo si $\lim(|x_{n}|)=0$. Dé un contraejemplo para mostrar que si $\lim(|x_{n}|)=0$, esto no implica que $\lim(x_{n})=0$.
+}
+
+\cprob {
+	Pruebe que si $x_{n}\geq 0$ para todo $n\in \N$ y $\lim(x_{n})=0$, entonces $\lim(\sqrt{x_{n}})=0$.
+}
+
+
+\cprob {
+	Sea $b\in (0,1)$. Muestre que $\lim(nb^{n})=0$.
+}
+
+\cprob {
+	Muestre que $\lim \left((2n)^{1/n}\right)=1$.
+}
+
+\cprob {
+	Si $\lim(x_{n})=x>0$, muestre que existen un número natural $K$ tal que si $n\geq K$, entonces $\frac{1}{2}x \leq x_{n} \leq 2x$. 
 }
