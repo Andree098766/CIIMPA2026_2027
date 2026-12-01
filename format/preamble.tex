@@ -1,0 +1,230 @@
+% Margen
+\usepackage[letterpaper, margin=1in]{geometry}
+
+% \usepackage{showframe} %% Este paquete deja visibles los margenes de la hoja
+
+% Tildes + Unicode
+\usepackage[utf8]{inputenc}
+\usepackage{natbib}
+\usepackage{graphicx}
+\usepackage{ragged2e}
+\usepackage{fancyhdr}
+
+% La lengua de Cervantes
+\usepackage[spanish]{babel}
+
+% Color
+\usepackage[table, dvipsnames]{xcolor}
+
+% Librería de control de espacios
+\usepackage{setspace}
+
+% Tablas y figuras
+\usepackage{multirow}
+\usepackage{multicol}
+\usepackage{subcaption}
+
+% Texto de relleno (lorem)
+\usepackage{blindtext}
+
+% Cajas
+\usepackage{framed}
+\usepackage[most]{tcolorbox} %caja de color
+
+% Símbolos
+\usepackage{pifont}
+
+
+% Numeración perrona
+\usepackage{enumitem}
+
+% Hiper-referencias 
+\usepackage{hyperref}
+
+
+% Librerías para mate
+\usepackage{cancel}
+\usepackage{amsmath, amsthm, amssymb}
+\usepackage{polynom}
+\usepackage{pgf, tikz, pgfplots}
+\pgfplotsset{compat=1.15}
+\usepackage{mathrsfs}
+\usetikzlibrary{
+    arrows,
+    babel,
+    calc,
+    intersections,
+    positioning,
+    shapes,
+    spy
+}
+\usepackage{amsmath, amsfonts, amssymb, amsthm}
+
+% Utilidad del archivo actual
+\usepackage{currfile}
+
+
+% Colores-----------------------------------------------------------------
+
+\definecolor{color1}{RGB}{150,20,190}
+\definecolor{color2}{RGB}{250,235,255}
+\definecolor{color3}{RGB}{20,30,220}
+
+% Encabezado-------------------------------------------------------
+
+\fancypagestyle{Nombre}{
+	\fancyhead[l]{PRISMA}
+	\fancyhead[r]{Solucionario 2026-2027}
+	\fancyfoot[c]{\thepage}
+}
+
+% ----------------------------------------------------------------
+
+\newcommand{\Col}[1]{\textcolor{black!85!blue}{#1}}
+
+
+% Signos de agrupación
+\newcommand{\Par}[1]{\left(#1\right)}
+\newcommand{\Abs}[1]{\left|#1\right|}
+\newcommand{\Corch}[1]{\left[#1\right]}
+
+
+% Abreviaturas
+\DeclareMathOperator{\grad}{grad}
+\DeclareMathOperator{\cis}{cis}
+
+
+% Conjuntos numéricos
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+
+
+% Vínculo o barra arriba
+\newcommand{\con}[1]{\overline{#1}}
+
+
+% Demostrado
+\renewcommand{\qedsymbol}{$\blacksquare$}
+
+% Decimales representado por punto en lugar de coma
+\spanishdecimal{.}
+
+% Numeradores De Teoremas-----------------------------------------------------------------
+
+%\newtheoremstyle{Colorsito}{}{}{}{}
+%{\color{Maroon}\bfseries}{.}{0.5em}{}
+%\theoremstyle{Colorsito}
+\theoremstyle{definition}
+\newtheorem{ide}{Identidad}
+\newtheorem{teo}{Teorema}
+\newtheorem{lemma}{Lema}
+\newtheorem*{cri}{Criterio de calificación}
+\theoremstyle{remark}
+\newtheorem*{nota}{Nota}
+
+% Cajas estilizadas de Teoremas-----------------------------------------------------------------
+
+\newcommand{\titulizador}[4]{
+	\begin{flushleft}
+	    \hspace{-.2cm}
+		\includegraphics[height=2.30cm]{00_Imágenes/LogoOMG.png} 
+	\end{flushleft}
+	\vspace{-2.7cm} 
+	\hspace{2.5cm} 
+	\parbox{13cm}{{\large #1}\\#2\\#3\\#4}
+	\vspace{1mm}}
+
+\newcommand{\examen}[1][]{
+    \begin{center}
+    	\centerline{\rule{1\textwidth}{1pt}}
+    	\begin{minipage}{0.9\textwidth}
+    		\center
+    		{\large \textbf{#1}}\\
+    		{}
+    	\end{minipage}
+    	\centerline{\rule{\textwidth}{1pt}}
+    \end{center}
+
+}
+
+\newcommand{\OMCC}[0]{examen selectivo OMCC-PAGMO }
+
+\newcommand{\ibero}[0]{examen selectivo Ibero }
+
+\newcommand{\pro}[2][]{
+    \begin{tcolorbox}[colback=black!5!white, colframe=black!, title=\textsc{Problema #1}]
+    #2
+    \end{tcolorbox}
+}
+
+
+% -----------------------------------------------------------------
+
+\setlength\arrayrulewidth{1pt}
+% \setlist[enumerate]{label*=\color{Maroon}\textbf{\alph*)}}
+
+%------------------------------------------------------------------
+
+\newcommand{\linesolucion}[1]{
+  \textcolor{black!75!white}
+  {
+  \noindent\makebox[\linewidth]{\hrulefill\quad \textsc{Solución #1} \quad\hrulefill }
+  }
+  \\
+}
+
+
+
+% ------------------ Comandos con contador global ------------------ %
+\newcounter{weeknum}
+\newcounter{probnum}[weeknum]
+\newcounter{solnum}[probnum]
+
+% Problem box:
+% Optional [#1] = topic/tag; Mandatory {#2} = problem statement
+\newcommand{\cprob}[2][]{%
+  \refstepcounter{probnum}%
+  \begin{tcolorbox}[
+    colback=black!5!white,
+    colframe=black!85!white,
+    title={\textsc{Problema \theprobnum\if\relax\detokenize{#1}\relax\else\ (#1)\fi}}
+  ]%
+  #2%
+  \end{tcolorbox}%
+}
+
+% Select an existing problem number and reset its solution counter
+\newcommand{\setproblem}[1]{%
+  \setcounter{probnum}{\numexpr#1-1\relax}%
+  \refstepcounter{probnum}%
+}
+
+% Solution divider line:
+% Optional [#1] = author or method label
+\newcommand{\clinesol}[1][]{%
+  \stepcounter{solnum}%
+  \par\medskip
+  {\textcolor{black!75!white}{%
+    \noindent\makebox[\linewidth]{%
+      \hrulefill\quad
+      \textsc{Solución \theprobnum.\thesolnum\if\relax\detokenize{#1}\relax\else\ - #1\fi}%
+      \quad\hrulefill
+    }%
+  }}%
+  \par\smallskip\noindent
+}
+
+
+% --- Include multiple files ---
+\ExplSyntaxOn
+\NewDocumentCommand{\inputlist}{m}
+ {
+  \clist_map_inline:nn {#1}
+   {
+    \input{\currfiledir ##1}
+   }
+ }
+\ExplSyntaxOff

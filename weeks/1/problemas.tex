@@ -1,0 +1,122 @@
+\stepcounter{weeknum}
+\section{Semana \theweeknum}
+
+\subsection{Spivak, capítulo 7}
+
+\cprob {
+	Suponga que $f$ es una función continua en $[a,b]$ y que $f(x)$ es siempre
+    racional. ¿Qué puede decirse acerca de $f$?
+}
+
+\inputlist{
+    p1/lisa1.tex,
+    p1/beto1.tex
+}
+
+
+\cprob {
+	¿Cuántas funciones continuas $f$ satisfacen que $(f(x))^2 = x^2$ para todo $x$?
+}
+
+
+\cprob {
+	Suponga que $f$ y $g$ son funciones continuas tales que $(f)^2 = (g)^2$ y
+    que $f(x)\neq 0$ para todo $x$.
+    Demuestre que $f(x)=g(x)$ para todo $x$ o $f(x)=-g(x)$ para todo $x$.
+}
+
+\cprob {
+	Suponga que $f$ y $g$ son funciones continuas en $[a,b]$ y que $f(a)< g(a)$,
+    pero $f(b)>g(b)$. Demsotrar que $f(x)=g(x)$ para algún $x\in [a,b]$.
+}
+
+\cprob {
+	Sea $f$ una función continua en $[0,1]$ y $f(x)$ está en $[0,1]$ para todo $x$. Demostrar que $f(x)=x$ para algún $x\in [0,1]$.
+}
+
+\cprob {
+	\begin{enumerate}
+		\item Sea $f$ una función continua en $[0,1]$ y $f(x)$ está en $[0,1]$ para todo $x$. Demostrar que $f(x)=-x$ para algún $x\in [0,1]$.
+
+		\item Sea $f$ una función continua en $[0,1]$ y $f(x)$ está en $[0,1]$ para todo $x$. Si $g$ es continua en $[0,1]$ y $g(0)=0$ y $g(1)=1$ o $g(0)=1$ y $g(1)=0$, entonces $f(x)=g(x)$ para algún $x\in [0,1]$.
+	\end{enumerate}
+}
+
+\cprob {
+	Si $f$ es una función continua en $[0,1]$, sea $\|f\|$ el valor máximo de $|f(x)|$ en $[0,1]$. Demostrar que $\|f+g\|\leq \|f\| + \|g\|$. Dar un ejemplo en el que $ \|f+g\|\neq \|f\| + \|g\| $.
+}
+
+\cprob {
+	Sea $f$ un polinomio cualquiera. Muestre que existe algún real $y$ tal que $|f(y)|\leq |f(x)|$ para todo $x$ real.
+}
+
+\cprob { 
+	\begin{enumerate}
+		\item Suponga que $f$ es una función continua en $[0,1]$ y $f(0)=f(1)$. Sea $n$ un número natural cualquiera y mayor que $1$. Demostrar que existe algún número $x$ tal que $f(x)=f(x+1/n)$.
+
+		\item Supóngas que $0<a<1$ pero que $a$ no puede escribirse como un número de la forma $1/n$ para ningún natural $n$. Hallar una función $f$que sea continua en $[0,1]$ y que satisfaga que $f(0) =f(1)$, pero que no satisfaga que $f(x)=f(x+a)$ para ningún $x$.
+	\end{enumerate}
+}
+
+\cprob {
+	Demostrar que no existe ninguna función continua $f$ definida en los reales que tome exactamente dos veces cada uno de los valores.
+}
+
+\subsection{Bartle, subsección 2.4}
+
+\cprob {
+	Sean $X=Y:= \{x\in \R:0<x<1\}$. Definimos $h:X\times Y \to \R$ por $h(x,y) = 2x+y$.
+	\begin{enumerate}
+		\item Para cada $x\in X$, encuentre $f(x):= \sup\{h(x,y): y\in Y\}$, luego encuentre $\inf\{f(x):x\in X\}$.
+		\item Para cada $y\in Y$, encuentre $g(y):= \inf\{h(x,y): x \in X\}$, luego encuentre $\sup\{g(y) : y\in Y\}$. Compare con el resultado del inciso anterior.
+	\end{enumerate}
+}
+
+\cprob {
+	Sean $X$ e $Y$ conjuntos no vacíos y sea $h:X\times Y\to\R$ una función cuyo rango está acotado en $\R$. Sean $f:X\to\R$ y $g:Y\to\R$ funciones definidas por
+	\[
+	f(x):=\sup\{h(x,y):y\in Y\},
+	\qquad
+	g(y):=\inf\{h(x,y):x\in X\}.
+	\]
+
+	Demuestre que
+	\[
+	\sup\{g(y):y\in Y\}
+	\leq
+	\inf\{f(x):x\in X\}.
+	\]
+
+	En ocasiones, expresamos esto escribiendo
+	\[
+	\sup_{y}\inf_{x}h(x,y)
+	\leq
+	\inf_{x}\sup_{y}h(x,y).
+	\]
+}
+
+\cprob {
+	Sean $X$ e $Y$ conjuntos no vacíos y sea
+	$h:X\times Y\to\mathbb{R}$ una función cuyo rango está acotado
+	en $\mathbb{R}$. Sean $F:X\to\mathbb{R}$ y
+	$G:Y\to\mathbb{R}$ las funciones definidas por
+	\[
+	F(x):=\sup\{h(x,y):y\in Y\},
+	\qquad
+	G(y):=\sup\{h(x,y):x\in X\}.
+	\]
+
+	Establezca el \textbf{Principio del Supremo Iterado}:
+	\[
+	\begin{aligned}
+		\sup\{h(x,y):x\in X,\ y\in Y\}
+		&=\sup\{F(x):x\in X\}\\
+		&=\sup\{G(y):y\in Y\}.
+	\end{aligned}
+	\]
+}
+
+
+\cprob {
+	Si $u>0$ es cualquier número real y $x<y$, muestre que existe un número racional $r$ tal que $x<ru<y$. (Entonces, el conjunto $\{ru:r\in\Q\}$ es denso en $\R$.)
+}
