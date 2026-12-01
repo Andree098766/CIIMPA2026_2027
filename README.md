@@ -42,14 +42,17 @@ donde utilizo el siguiente formato.
 Para demostrar la Hipótesis de Riemann, es tan simple como...
 ```
 
-Luego, para que mi solución aparezca, debo de añadirlo a la lista de soluciones
+Luego, para que mi solución aparezca, debo de añadirla a la lista de soluciones
 ya existente (o crearla). Para eso edito el archivo `weeks/6/problemas.tex`, encuentro el problema 7, y añado mi solución.
 
 ```latex
 \cprob {
     Demuestre que la Hipótesis de Riemann es verdadera.
 }
-\inputlist{
+\inputlist {
+    p7/masullo1.tex,
+    p7/levant1.tex,
+    p7/levant2.tex,
     p7/abner1.tex
 }
 ```
