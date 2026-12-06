@@ -1,0 +1,29 @@
+\clinesol[Abner Méndez]
+Se puede redefinir $||f||$ de la siguiente manera:
+\[||f||=\max(|f_{\max}|,|f_{\min}|)\]
+Donde $f_{\max}$, $f_{\min}$ son el valor máximo y mínimo que tiene la función en el intervalo $[0,1]$.
+
+Suponiendo que g es continua en $[0,1]$ se cumple las siguientes propiedades.
+\[
+	(f+g)_{\max}=f_{\max}+g_{\max}\hspace{10mm}
+	(f+g)_{\min}=f_{\min}+g_{\min}
+\]
+También se tiene algunas propiedades del máximo.
+\[
+\begin{aligned}
+	\max(a+c,b+d)\leq& \max(a,b)+\max(c,d)\\
+	a\leq c, b\leq d \implies& \max(a,b)\leq \max(c,d)
+\end{aligned}
+\]
+Las cuáles son fáciles de verificar. Sin pérdida de la generalidad suponga que $\max(a+c,b+d)$ $=a+c$, como $a\leq \max(a,b)$ y $c\leq \max(c,d)$ entonces $a+c\leq \max(a,b)+ \max(c,d)$. Por otro lado, suponga que $\max(a,b)=a$ entonces se cumpleq que $a\leq c \leq \max(c,d)$.
+
+Dicho esto y usando la desigualdad triangular, se tiene que:
+\[
+\begin{aligned}
+	||f+g||=& \max(|(f+g)_{\max}|,|(f+g)_{\min}|)\\
+	=& \max(|f_{\max}+g_{\max}|,|f_{\min}+g_{\min}|)\\
+	\leq & \max(|f_{\max}|+|g_{\max}|,|f_{\min}|+|g_{\min}|)\\
+	\leq & \max(|f_{\max}|,|f_{\min}|)+\max(|g_{\max}|,|g_{\min}|)=||f||+||g||
+\end{aligned}
+\]
+Un ejemplo de $||f+g||\leq ||f||+||g||$ está cuando $f(x)=2$ y $g(x)=-x-1$. 
