@@ -1,0 +1,32 @@
+\clinesol[Angel Molina]
+
+Procedemos por contradicción.
+Súpongamos que tal \(f\) existe.
+Consideremos \(f(a) = f(b) = M\).
+\emph{Lema 1:} \(f(x) > M\) o \(M > f(x)\) para toda \(x \in [a, b]\).
+Basta considerar lo contrario: si existen \(f(x) > M\) y \(f(y) < M\), por el teorema del valor intermerdio existe
+un \(c\) tal que \(f(c) = M\), ¡contradicción!
+
+Centremonos en el caso \(f(x) > M\) para toda \(x \in [a, b]\).
+\emph{Lema 2:} Existe un único \(a_1\) tal que \(f(a_1) > f(x)\) con \(x \in [a, b]\) y \(x \neq a_1\).
+Por el Teorema 3 del cápitulo 7 existe \(a_1\) tal que \(f(a_1) \geq f(x)\) para toda \(x \in [a, b]\).
+Afirmamos que solo existe un número de este tipo.
+Para esto, súpongamos que existen dos: \(a_1\) y \(a_2\) con \(f(a_1) = f(a_2) = L\).
+Por el lema 1 tenemos \(f(x) > L\) o \(L > f(x)\) para toda \(x \in [a_1, a_2]\).
+Como \(L\) es máximo en el intervalo, se sigue que \(f(x) < L\) para toda \(x \in [a_1, a_2]\).
+Notemos que todo valor entre \(f(a)\) y \(f(a_1)\) ocurre solo una vez, pues ocurren de nuevo en \(f(a_1)\) y \(f(b)\).
+Esto es por el teorema del valor intermedio. 
+Así que cualquier valor que ocurra en \(f(x)\) con \(x \in [a_1, a_2]\) ocurrida tres veces, ¡contradicción!.
+Concluímos que \(a_1\) es único.
+
+Ahora, por el lema 2 es inmediato que los valores que toma \(f\) entre \([a, a_1]\) suceden solo una vez,
+pues se repiten de nuevo en \([a_1, b]\). Esto se sigue por el teorema del valor intermedio.
+
+En fin, consideremos ahora \(f(a_1) = f(b_1) = N\).
+Como ya tenemos que \(f(a_1)\) es máximo, conseguimos del lema 1 que \(f(x) < N\) para toda \(x \in [a_1, b_1]\).
+Nuestra conclusión es evidente: existe \(f(x) = f(y) = f(z)\), tal que \(x \in [a, a_1]\), \(y \in [a_1, b]\) y \(z \in [b, b_1]\).
+El \(z\) proviene de nuevo del lema 2.
+De nuestros lemas anteriores. ¡Contradicción! 
+El caso \(M > f(x)\) es completamente análogo.
+
+Tal función no existe. Terminamos. 
