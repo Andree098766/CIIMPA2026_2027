@@ -1,0 +1,33 @@
+\clinesol[Angel Molina]
+
+Afirmamos que hay 4 de estas funciones:
+\(f(x) = |x|\), \(f(x) = -|x|\) y
+\begin{multicols}{2}
+\[
+    f(x) = \begin{cases}
+    |x| \text{ si } x \geq 0. \\
+    -|x| \text{ si } x \leq 0.
+    \end{cases}
+\]
+
+\[
+    f(x) = \begin{cases}
+    -|x| \text{ si } x \geq 0. \\
+    |x| \text{ si } x \leq 0.
+    \end{cases}
+\]
+\end{multicols}
+Es claro que cumplen la condición dada. Ahora mostramos que son todas.
+
+De la condición, conseguimos que \(|f(x)| = |x|\), así que \(f(0) = 0\).
+Veamos que \(|f(x)| = |x|\) significa que para algunos \(x\) tenemos \(f(x) = x\) y para otros \(f(x) = -x\).  
+Así que llamemos \(A\) al conjunto de \(x\) tales que \(f(x) = x\) y \(B\) al conjunto de \(x\) tales que \(f(x) = -x\).
+Ahora veamos que para todo \(a \in A\) tenemos \( \lim_{x \to a} f(x) = a\), así que para todo \(x\) suficientemente cercano a \(a\) tenemos \(f(x) = x\).
+De otro modo no se cumpliría la hipotesis de \(f\) ser continua.
+Así que podemos tomar \(x = a + \epsilon\), con \(\epsilon \neq 0\). 
+Esto implica que \(A\) son todos los números positivos, o todos los negativos (o ambos), 
+pues podemos propagar la propiedad \(f(x) = x\) a los números cercanos.
+Por supuesto, es claro \(f(0) = 0\), es un ``muro'' que separa los negativos de los positivos.
+De forma análoga lo mismo sucede para \(B\).
+Se sigue que las únicas funciones que cumplen son las ya dadas.
+\qed
