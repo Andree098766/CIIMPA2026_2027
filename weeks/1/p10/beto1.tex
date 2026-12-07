@@ -1,0 +1,43 @@
+\clinesol[Alberto Velásquez]
+
+
+Asumamos que dicha función existe, de modo que existen $a < b$ tales que
+$f(a) = f(b)$. Analizando el comportamiento de $f$ en $[a, b]$, podemos notar
+que para todo $x \in [a, b]$, $f(x) > f(a)$ o bien $f(x) < f(a)$, ya que,
+en caso contrario, habría una imagen mayor y una menor que $f(a)$;
+el teorema del valor intermedio garantizaría la existencia de una tercera imagen
+de $f(a)$.
+
+Sea $f^*$ la función $f$ restringida al dominio $[a, b]$.
+Sin pérdida de la generalidad, asumamos que $\forall x \in [a, b]$ se cumple que
+$f(x) > f(a)$. Luego, por ser una función continua, debe de tener un supremo y
+un ínfimo, y es inmediato que $f(a) = f(b) = \inf f^*$. Como una función
+constante no cumple las condiciones necesarias, $\sup f^* > \inf f^*$.
+
+Denotemos con $s_0$ a una preimagen de $\sup f^*$.
+Notemos ahora que, por los \textit{tres teoremas fuertes}, el intervalo
+$[a, s_0]$ tiene como imagen a $[f(a), \sup f^*]$, lo mismo con $[s_0, b]$;
+así que todos los valores distintos de $\sup f^*$ tienen dos preimágenes.
+Sabiendo esto, podemos ver que para todo real $x$ fuera de
+$[a, b]$, se cumple que $f(a) > f(x)$, porque, de otro modo, existiría un
+valor con al menos tres preimágenes, rompiendo la condición del problema,
+por tanto, $\sup f^* = \sup f$.
+
+Ahora sabemos con certeza que la segunda preimagen $\sup f$ se encuentra
+en el intervalo $[a, b]$, la llamaremos $s_1$. De nuevo, sin pérdida de la
+generalidad, podemos asumir $s_0 < s_1$. Similar a como se hizo antes,
+el intervalo $[a, s_0]$ tiene como imagen al intervalo $[f(a), \sup f]$;
+lo mismo pasa con $[s_1, b]$.
+
+Ahora, la función en el intervalo $[s_0, s_1]$ tiene un ínfimo (que es
+diferente del supremo, caso contrario sería una función constante).
+Sin embargo, por el teorema del valor intermedio, ya habían dos preimágenes
+de dicho ínfimo en los intervalos antes descritos; llegamos a una contradicción,
+por lo tanto, no existe dicha función continua.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=10cm]{images/placeholders/p10_beto.png}
+    \caption{Gráfica provisional}
+    \label{fig:w1p10}
+\end{figure}
