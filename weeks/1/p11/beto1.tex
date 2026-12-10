@@ -1,0 +1,37 @@
+\clinesol[Alberto Velásquez]
+
+\begin{enumerate}
+    \item Sea $x \in X$ fijo. Notemos que, por definición, si $y \in Y$ entonces
+        $0 < y < 1$, de modo que $2x + 0 < 2x < 2x + 1$, así que $2x$ y $2x + 1$
+        son cotas inferior y superior, respectivamente.
+
+        Para demostrar que $2x + 1$ es el supremo, demostraremos que
+        $\forall \varepsilon > 0$ es cierto que $2x + 1 - \varepsilon$ no es una
+        cota superior.
+        Por la propiedad arquimediana, existe algún $n > \varepsilon$ tal que
+        $n \in \N$ con $n > 1$, de modo que
+        \begin{alignat*}{2}
+          n &> \varepsilon & &> 0 \\
+          1 &> \frac\varepsilon{n} & &> 0 \\
+          -1 &< -\frac\varepsilon{n} & &< 0 \\
+          0 &< 1 -\frac\varepsilon{n} & &< 1
+        \end{alignat*}
+        y, sabiendo esto, notamos que
+        $2x + 1 - \varepsilon < 2x + 1 - \frac\varepsilon{n}$ de modo que encontramos
+        una imagen mayor; así que $2x + 1 - \varepsilon$ no es una cota superior,
+        demostrando que $2x + 1$ es el supremo.
+
+        Con esto último, vemos que $f(x) = 2x + 1$. El ínfimo de dicha función
+        es en $1$, ya que $1 < 2x + 1$; además, por propiedad arquimediana,
+        siempre existe un $n$ suficientemente grande tal que
+        $1 + \frac{\varepsilon}{n}$ sea una imagen válida, y que es estrictamente
+        menor que $1 + \varepsilon$.
+
+
+    \item Sea $y \in Y$ fijo. Si $x \in X$, entonces $0 < 2x < 2$, así que
+        $0 + y < 2x + y < 2x + y$, de modo que encontramos cotas.
+        Notemos $y + \varepsilon$ no puede ser una cota inferior, ya que existe
+        un $n$ suficientemente grande tal que
+        $y + \frac\varepsilon{n} > y + \varepsilon$ y que esté dentro de las imágenes;
+        de modo que $y$ es el ínfimo.
+\end{enumerate}

@@ -1,0 +1,24 @@
+\clinesol[Alberto Velásquez]
+
+
+Por facilidad, utilicemos los argumentos $x_0$ y $y_0$ para $f$ y $g$ respectivamente.
+Para un $x_0$ dado, se cumple que
+$$
+    \forall y \in Y \quad h(x_0, y) \leq \sup \left\{ h(x_0, y) : y \in Y \right\} = f(x_0)
+$$
+y para $g$ se cumple algo análogo. Esto da pie a la siguiente desigualdad.
+$$
+    g(y_0) \leq h(x_0, y_0) \leq f(x_0)
+$$
+
+
+
+Como no asumimos nada especial para $x_0$ o $y_0$, se sigue que la desigualdad
+funciona para cualquier par de valores. Esto se simplifica a $g(y_0) \leq
+f(x_0)$, así que $g(y_0)$ es una cota inferior para $f$, sin importar el valor
+de $x_0$ o $y_0$, ahora renombrados simplemente como $x$ y $y$.
+
+Sabiendo que $g(y)$ es una cota inferior de $f(X)$, por definición, es cierto que $g(y)
+\leq \inf f$. Dualmente, $f(x)$ es una cota superior de $g(Y)$, así que $\sup g \leq f(x)$,
+de modo que $\sup g$ es una cota inferior de $f$; por
+definición, $\sup g \leq \inf f$.
