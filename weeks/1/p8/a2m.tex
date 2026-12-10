@@ -1,0 +1,27 @@
+\clinesol[Angel Molina]
+
+Es evidente que \(f\) es continua al ser polinomial.
+Notemos que si \(f\) tiene una raiz \(r \in \mathbb{R}\) terminamos, pues:
+\[
+f(r) = 0 \leq |f(x)|
+\]
+Así que súpongamos que \(f\) no tiene raices reales.
+Esto es, \(f = a_{0} + a_{1}x + \ldots + a_{2n}x^{2n}\),
+si fuera impar entonces (por teorema) \(f\) tendría al menos una raíz real.
+Consideremos ahora \(a \in \mathbb{R}^+\) y el intervalo \([-a, a]\).
+Por teorema, existe \( |f(y)| \leq |f(x)| \) para toda \(x\) en el intervalo.
+Afirmamos que basta encontrar un \(a\) lo suficientemente grande para encontrar el \(f(y)\) buscado.
+
+La idea clave: sí hacemos \(a\) cada vez mayor, eventualmente \(|f(y)|\) sera constante. 
+Ese será, evidentemente, el \(|f(y)|\leq |f(x)|\) para todo \(x\) real.
+Consideremos entonces la secuencia de reales positivos \(a_1, a_2, \ldots\).
+Entonces para \(a_i\) tenemos \(|f(y_i)| \leq |f(x)|\) en el intervalo \([-a_i, a_i]\).
+Notemos que \(|f(x)| \to \infty\) con \(x \to \infty\) al tener esta grado par.
+Eventualmente, conseguiremos el mínimo \(f(y_i)\), pues si seguimos en la secuencia
+solo encontraremos mayores valores de \(|f(x)|\) al tender esta al infinito. 
+
+Así que llamemos \(a\) al primer elemento de la secuencia que consigue el menor \(|f(y)|\).
+Es claro que \(|f(y)|\leq |f(x)|\) para todo \(x\) real.
+Justo lo que queríamos.
+Terminamos.
+\qed

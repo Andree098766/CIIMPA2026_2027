@@ -1,0 +1,18 @@
+\clinesol[Angel Molina]
+
+Básicamente, buscamos demostrar para \(F(x)\)
+\[
+\sup \{ \sup \{h(x,y): y \in Y\}: x \in X\} = \sup\{h(x,y):x\in X,\ y\in Y\}.
+\]
+En fin, sea \(S = \sup\{h(x,y):x\in X,\ y\in Y\}\).
+Notemos que \(h(x, y) \leq F(x) \leq S\), con \(x\) fijo e \(y\) variable.
+Notemos también que esto funciona para todo \(x\):
+\[
+\sup_{x\in X} F(x) \leq S.
+\]
+Aún más, \(h(x, y) \leq F(x) \leq \sup_{x\in X} F(x)\) para cualquier elección \((x,y)\).
+Así que \(\sup_{x\in X} F(x)\) es cota superior: \(S \leq \sup_{x\in X} F(x)\).
+Se sigue que \(S = \sup_{x\in X} F(x)\).
+Lo que queríamos.
+La demostración es análoga para \(G(y)\).
+\qed

@@ -1,0 +1,44 @@
+\clinesol[Angel Molina]
+\begin{enumerate}
+    \item Afirmamos que \(f(x) = 2x + 1\) y que \( \inf\{f(x):x\in X\} = 1\).
+    Procedemos con las propiedades álgebraicas del supremo:
+    \begin{align*}
+        f(x) &:= \sup\{h(x,y): y\in Y\} \\
+        &= \sup\{2x + y: y\in Y\} \\
+        &= 2x + \sup\{y: y\in Y\} \qquad \text{Al ser } 2x \text{ una constante.} \\
+        &= 2x + \sup (0, 1) \\
+        &= 2x + 1
+    \end{align*}
+    Como queriamos.
+    Del mismo modo, se sigue para el ínfimo
+    \begin{align*}
+        \inf\{f(x):x\in X\} &= \inf \{2x + 1: x \in X\}\\
+        &= \inf \{2x: x \in X\} + 1 \\
+        &= \inf (0, 2) + 1 \\
+        &= 1
+    \end{align*}
+
+    \item La segunda parte es similar. 
+    Para el \(g(y)\) tenemos:
+    \begin{align*}
+        g(y) &:= \inf\{h(x,y): x \in X\}\\
+        &= \inf \{2x + y: x \in X\} \\
+        &= \inf \{2x: x \in X\} + y \\
+        &= \inf (0, 2) + y \\
+        &= y
+    \end{align*}
+    Que es justo lo que esperabamos.
+    Para el supremo de estas funciones:
+    \begin{align*}
+        \sup\{g(y) : y\in Y\} &= \sup \{y: y \in Y\} \\
+        &= \sup \{y \in Y\} \\
+        &= \sup (0, 1) \\
+        &= 1
+    \end{align*}
+    
+    Es decir, tenemos que:
+    \[
+    \inf_{x\in X} \sup_{y \in Y} h(x,y) = 1 = \sup_{y \in Y} \inf_{x \in X} h(x,y).
+    \]
+    \qed
+\end{enumerate}
